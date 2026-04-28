@@ -124,7 +124,6 @@ See the [Environment-Based Client Initialization](doc/environment-based-client-i
 The SDK can be configured to use a different environment for making API calls. Available environments are:
 
 - Production
-- Sandbox
 
 ### Fields
 
